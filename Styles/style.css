@@ -1,0 +1,192 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: "Work Sans", sans-serif;
+    font-optical-sizing: auto;
+}
+
+.background-image{
+    position: relative;
+}
+
+.background-image img{
+    width: 100%;
+    height: 800px;
+}
+
+.contact-container{
+    position: absolute;
+    top: 222px;
+    right: 230px;
+    /* bottom: 8px; */
+    width: 450px;
+    text-align: right;
+}
+
+.contact-container h1{  
+    font-size: 65px;
+    margin-bottom: 24px;
+    color: #151414;
+}
+
+.contact-container p{
+    line-height: 26px;
+    font-size: 16px;
+    margin-bottom: 32px;
+    color: #444343;
+}
+
+.btn{
+    background-color: #F15B22;
+    color: white;
+    padding: 12px 21px;
+    border: none;
+    border-radius: 6px;
+}
+
+#top-margin{
+    margin-top: 130px;
+}
+
+.experience-container{
+    width: 71%;
+    max-width: 1140px;
+    display: flex;
+    justify-content: space-between;
+    margin: 0 auto;
+}
+.previous{
+    padding-top:160px;
+    width: 416px;
+}
+
+.h3-style{
+    font-size: 40px;
+    margin-bottom: 25px;
+    color: #151414;
+}
+
+.previous p{
+    color: #444343;
+    line-height: 26px;
+    font-size: 16px;
+    margin-bottom: 16px;
+}
+
+.previous ul li{
+    margin-bottom: 18px;
+    list-style: none;
+    color: #444343;
+}
+
+.previous ul li i{
+    color: green;
+    font-weight: 100px;
+}
+
+.previous .style-font{
+    font-style: italic;
+}
+
+.plans{
+    width: 71%;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.plans .plan-container{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 55px;
+}
+
+ .plan-card .p-style{
+    font-size: 30px;
+    font-weight: bold;
+    color: #151414;
+    margin: 16px 0px;
+ }
+
+ .plan-card p{
+    color: #737272;
+    font-size: 25px;
+ }
+
+.call{
+    width: 71%;
+    margin: 0 auto;
+}
+
+.call .image{
+    text-align: center;
+    position: relative;
+}
+
+.call-now{
+    text-align: start;
+    width: 450px;
+    position: absolute;
+    top: 60px;
+    left: 170px;
+}
+
+.image .gradient{
+    background: url(../images/watch.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.call-now h1{
+    color: white;
+    font-size: 40px;
+    margin-bottom: 24px;
+}
+
+.another-btn{
+    color: #F15B22;
+    background-color: white;
+    padding: 15px 25px;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 3px;
+}
+
+.footer{
+    background-color: #151414;
+    padding:130px 370px;
+    color: #f7f5f5;
+    display: flex;
+    justify-content: space-between
+}
+
+.future p{
+    line-height: 26px;
+    margin-bottom: 24px;
+    color: #b8b8b8;
+}
+
+.footer .future{
+    width:400px ;
+}
+
+.future h2{
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.icon img{
+    margin-right: 21px;
+}
+
+.input input{
+    display: block;
+    padding: 12px 23px;
+    background-color: #151414;
+    border: 1px solid #F3F3F3;
+    border-radius: 5px;
+    margin-bottom: 16px;
+}
